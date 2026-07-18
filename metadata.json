@@ -1,0 +1,6 @@
+{
+  "name": "나이스 AI 급식 가이드",
+  "description": "나이스 오픈 API로 전국의 학교 급식 식단을 조회하고, 구글 Gemini AI로 재미있는 급식 한줄평을 생성하는 전국의 모든 학생들을 위한 스마트 급식 가이드 서비스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
